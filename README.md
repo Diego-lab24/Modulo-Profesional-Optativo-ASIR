@@ -4,7 +4,7 @@ Proyecto web estático desarrollado únicamente con HTML como parte de la Tarea 
 
 ## Índice
 
-- [Instalación](#instalación)
+- [Instalacion](#instalacion)
 - [Estructura](#estructura)
 - [Mejoras](#mejoras)
 - [Control de versiones](#control-de-versiones)
